@@ -1,0 +1,2 @@
+芫荽注音（改） — derivative of Bpmf Iansui (Copyright 2022 But Ko).
+Regular: renamed, original glyph outlines retained. Bold: FreeType automated emboldening of main simple glyphs; original annotation components, IVS mappings, GSUB, and advances retained. Both faces share family and style-link metadata. Original copyright and license notices included.

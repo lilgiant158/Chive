@@ -1,0 +1,5 @@
+芫荽（改） — unofficial derivative of Iansui-Regular.ttf v1.012.
+Original: Copyright 2025 The Iansui Project Authors.
+Regular: original outlines and layout tables retained; family/style metadata renamed.
+Bold: FreeType automatic outline emboldening (0.022 em), original glyph and character mapping retained; stale TrueType hints removed.
+Both styles use shared family name, standard weight 400/700, and style-link bits. Distributed under SIL OFL 1.1; see OFL.txt.
