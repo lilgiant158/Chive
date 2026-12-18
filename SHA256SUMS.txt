@@ -1,6 +1,7 @@
+51a469bd0aaaaca82a97c16b3da92ac6eb96e88c4a355913053b2862c80dfedc  ./.github/workflows/package-font-preview.yml
 f38cf73db2746fcaaf7ba5bc0ccf7451d4861cf9ae8f52dbafbaefd71c958224  ./.gitignore
 4de1fa29bfb2dc77a113071c1f46db96b83cfea1331f4b699f37e160a3df24be  ./OFL.txt
-ab4bdc8bad593ac7dec27a133a7b58add0decf143d6f816c7bd243f4502ebf33  ./README.md
+38df82eea3e6213ac8c13e766bafea2c4ec6c6cdc6e4922bcb7d7181a9d5e438  ./README.md
 1d6da6b54e706304019d39185f4cd9fedbfa289c45026b8deefb58cf3095b671  ./fonts/BpmfModified/HerbStudyBpmfModified-Bold.ttf
 933d613678c93fe0d74f72e7b0a160dac73a149509e035967105490f7a497562  ./fonts/BpmfModified/HerbStudyBpmfModified-Regular.ttf
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./fonts/BpmfModified/LICENSE-2.0.txt

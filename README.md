@@ -8,31 +8,43 @@
 
 ## 下載字型
 
-**[v0.2.0-preview 版本發布頁](https://github.com/lilgiant158/Iansui-Modified/releases/tag/v0.2.0-preview)**（可下載 Source code (zip)，解壓縮後在 `fonts/Chive/` 或 `fonts/ChiveBpmf/` 找到所需的五個 TTF 檔及授權）。
+### 1. 一鍵下載（完整五種字重）
+
+選擇所需版本，一次下載五個 TTF 字型及隨附授權文件。解壓縮後可一次加入全部五種字重。
+
+- **[下載韭菜（五種字重 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/Chive-v0.2.0-preview.zip)**
+- **[下載韭菜注音（五種字重 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/ChiveBpmf-v0.2.0-preview.zip)**
+
+### 2. 挑選下載（單一字重）
+
+**一般使用者推薦下載 Regular（一般）及 Bold（粗體）即可**；其餘字重可依排版需求另外下載。
 
 | 字重 | 數值 | 韭菜｜無注音 | 韭菜注音 |
 | --- | ---: | --- | --- |
-| Regular 一般 | 400 | [TTF](fonts/Chive/ChiveStudy-Regular.ttf) | [TTF](fonts/ChiveBpmf/ChiveStudyBpmf-Regular.ttf) |
-| Medium 中等 | 500 | [TTF](fonts/Chive/ChiveStudy-Medium.ttf) | [TTF](fonts/ChiveBpmf/ChiveStudyBpmf-Medium.ttf) |
-| SemiBold 半粗體 | 600 | [TTF](fonts/Chive/ChiveStudy-SemiBold.ttf) | [TTF](fonts/ChiveBpmf/ChiveStudyBpmf-SemiBold.ttf) |
-| Bold 粗體 | 700 | [TTF](fonts/Chive/ChiveStudy-Bold.ttf) | [TTF](fonts/ChiveBpmf/ChiveStudyBpmf-Bold.ttf) |
-| ExtraBold 特粗體 | 800 | [TTF](fonts/Chive/ChiveStudy-ExtraBold.ttf) | [TTF](fonts/ChiveBpmf/ChiveStudyBpmf-ExtraBold.ttf) |
+| Regular 一般（推薦） | 400 | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/Chive/ChiveStudy-Regular.ttf) | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/ChiveBpmf/ChiveStudyBpmf-Regular.ttf) |
+| Medium 中等 | 500 | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/Chive/ChiveStudy-Medium.ttf) | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/ChiveBpmf/ChiveStudyBpmf-Medium.ttf) |
+| SemiBold 半粗體 | 600 | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/Chive/ChiveStudy-SemiBold.ttf) | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/ChiveBpmf/ChiveStudyBpmf-SemiBold.ttf) |
+| Bold 粗體（推薦） | 700 | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/Chive/ChiveStudy-Bold.ttf) | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/ChiveBpmf/ChiveStudyBpmf-Bold.ttf) |
+| ExtraBold 特粗體 | 800 | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/Chive/ChiveStudy-ExtraBold.ttf) | [下載 TTF](https://github.com/lilgiant158/Chive/raw/refs/tags/v0.2.0-preview/fonts/ChiveBpmf/ChiveStudyBpmf-ExtraBold.ttf) |
 
-- [韭菜字型及授權](fonts/Chive/)
-- [韭菜注音字型及授權](fonts/ChiveBpmf/)
-- [舊版芫荽（改）／芫荽注音（改）v0.1.0-preview](https://github.com/lilgiant158/Iansui-Modified/releases/tag/v0.1.0-preview)：舊版檔案依然保留。
+單獨下載字型時，也請保留相應的原作者授權文件：
+
+- [韭菜授權及修改紀錄](fonts/Chive/)
+- [韭菜注音授權及修改紀錄](fonts/ChiveBpmf/)
+- [版本發布頁 v0.2.0-preview](https://github.com/lilgiant158/Chive/releases/tag/v0.2.0-preview)
+- [舊版芫荽（改）／芫荽注音（改）v0.1.0-preview](https://github.com/lilgiant158/Chive/releases/tag/v0.1.0-preview)：舊版檔案依然保留。
 
 ## 安裝及使用
 
-1. 下載所需家族的五款 TTF 與隨附授權文件。不需要安裝 FontForge、Homebrew 或 Python 即可使用。
-2. macOS：開啟「字體簿」，安裝五個 TTF。舊版名稱與新版可以並存；既有文件不會自動換成韭菜。
-3. 在支援多字重的應用程式中選擇韭菜或韭菜注音，再選取 Regular、Medium、SemiBold、Bold 或 ExtraBold。舊版程式可能只支援一般與粗體，或將額外字重列為獨立字型。Canva 若支援自訂字型，可上傳各個 TTF 測試；第三至第五字重以及局部樣式切換尚未完整驗證。
+1. 選擇一鍵下載的完整 ZIP（解壓縮後安裝），或挑選所需的 TTF 字型。
+2. macOS：開啟「字體簿」，選取所需的 TTF 字型並加入；使用完整下載包時可一次選取五個字型檔。舊版名稱與新版可以並存；既有文件不會自動換成韭菜。
+3. 在支援多字重的應用程式中選擇韭菜或韭菜注音，再選取所需字重。舊版程式可能只支援一般與粗體，或將額外字重列為獨立字型。Canva 若支援自訂字型，可上傳各個 TTF 測試；第三至第五字重以及局部樣式切換尚未完整驗證。
 
 ## 字型製作與限制
 
 Regular 保留原字形；其他字重使用 FreeType 從 Regular 自動擴張輪廓，擴張量依序為 0.008、0.014、0.022、0.030 em。注音版僅加粗主要中文字，原有旁註注音輪廓、注音位置及多音字 IVS/GSUB 資料保持不變。每款韭菜包含 15,215 字形，每款韭菜注音包含 21,809 字形。
 
-所有五種字重均通過既有字形及名稱資料驗證，更名時確認原本的字形、字距與 OpenType 排版資料未發生變動。粗體輪廓由程式自動生成，並非逐字人工描修；繁複漢字可能出現筆畫黏合，Canva 及各作業系統安裝與顯示效果仍待實測。因此目前標記為預覽版，歡迎透過 [Issues](https://github.com/lilgiant158/Iansui-Modified/issues) 回報問題（請勿附上含個資的截圖）。
+所有五種字重均通過既有字形及名稱資料驗證，更名時確認原本的字形、字距與 OpenType 排版資料未發生變動。粗體輪廓由程式自動生成，並非逐字人工描修；繁複漢字可能出現筆畫黏合，Canva 及各作業系統安裝與顯示效果仍待實測。因此目前標記為預覽版，歡迎透過 [Issues](https://github.com/lilgiant158/Chive/issues) 回報問題（請勿附上含個資的截圖）。
 
 ## 原作與開源授權
 
@@ -63,4 +75,4 @@ done
 python scripts/rename_chive_family.py build build/renamed
 ```
 
-打包散布重建字型時，請將 `fonts/Chive/` 或 `fonts/ChiveBpmf/` 中相應授權及修改說明文件一併附上。原始一般與粗體重建方式也可參閱 [v0.1.0-preview 原說明](https://github.com/lilgiant158/Iansui-Modified/tree/v0.1.0-preview#readme)。
+打包散布重建字型時，請將 `fonts/Chive/` 或 `fonts/ChiveBpmf/` 中相應授權及修改說明文件一併附上。原始一般與粗體重建方式也可參閱 [v0.1.0-preview 原說明](https://github.com/lilgiant158/Chive/tree/v0.1.0-preview#readme)。
