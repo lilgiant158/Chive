@@ -8,14 +8,21 @@
 
 ## 下載字型
 
-### 1. 一鍵下載（完整五種字重）
+### 1. 下載推薦字重
+
+**推薦一般使用者：一次下載 Regular（一般）及 Bold（粗體）兩種字重。** ZIP 內含兩個 TTF 與隨附授權文件。
+
+- **[下載韭菜（一般＋粗體 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/Chive-Recommended-v0.2.0-preview.zip)**
+- **[下載韭菜注音（一般＋粗體 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/ChiveBpmf-Recommended-v0.2.0-preview.zip)**
+
+### 2. 下載完整字重
 
 選擇所需版本，一次下載五個 TTF 字型及隨附授權文件。解壓縮後可一次加入全部五種字重。
 
 - **[下載韭菜（五種字重 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/Chive-v0.2.0-preview.zip)**
 - **[下載韭菜注音（五種字重 ZIP）](https://github.com/lilgiant158/Chive/releases/download/v0.2.0-preview/ChiveBpmf-v0.2.0-preview.zip)**
 
-### 2. 挑選下載（單一字重）
+### 3. 分別下載
 
 **一般使用者推薦下載 Regular（一般）及 Bold（粗體）即可**；其餘字重可依排版需求另外下載。
 
@@ -36,8 +43,8 @@
 
 ## 安裝及使用
 
-1. 選擇一鍵下載的完整 ZIP（解壓縮後安裝），或挑選所需的 TTF 字型。
-2. macOS：開啟「字體簿」，選取所需的 TTF 字型並加入；使用完整下載包時可一次選取五個字型檔。舊版名稱與新版可以並存；既有文件不會自動換成韭菜。
+1. 下載推薦或完整字重 ZIP（解壓縮後安裝），或分別下載所需的 TTF 字型。
+2. macOS：開啟「字體簿」，選取所需的 TTF 字型並加入；使用 ZIP 下載包時可一次選取其中所有字型檔。舊版名稱與新版可以並存；既有文件不會自動換成韭菜。
 3. 在支援多字重的應用程式中選擇韭菜或韭菜注音，再選取所需字重。舊版程式可能只支援一般與粗體，或將額外字重列為獨立字型。Canva 若支援自訂字型，可上傳各個 TTF 測試；第三至第五字重以及局部樣式切換尚未完整驗證。
 
 ## 字型製作與限制
