@@ -1,0 +1,8 @@
+芫荽（改） — unofficial derivative of Iansui-Regular.ttf v1.012.
+Original: Copyright 2025 The Iansui Project Authors.
+Regular: original outlines and layout tables retained; family/style metadata renamed.
+Bold: FreeType automatic outline emboldening (0.022 em), original glyph and character mapping retained; stale TrueType hints removed.
+Both styles use shared family name, standard weight 400/700, and style-link bits. Distributed under SIL OFL 1.1; see OFL.txt.
+Five-weight test (2026-12-18): added Medium (500; 0.008 em), SemiBold (600; 0.014 em), and the previously generated ExtraBold (800; 0.030 em). Each is automatically generated from the existing Regular outlines, with unchanged cmap, layout tables and advances. The original published Regular and Bold (700; 0.022 em) files are unchanged. All five share typographic family metadata; additional weights have distinct legacy family names for older software. No individual optical correction or cross-platform installation testing has been performed.
+
+Chive / 韭菜 (v0.2.0-preview, 2026-12-18): renamed the five-weight Iansui derivative family to distinguish it from the upstream project. All outlines, cmap, glyph metrics and OpenType layout tables are byte-for-byte identical to the previous five-weight test fonts. Updated naming and font revision, preserving upstream copyright, manufacturer/designer, license and source URL records. Non-official derivative; no affiliation or endorsement asserted.
