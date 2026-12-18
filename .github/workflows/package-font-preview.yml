@@ -1,0 +1,41 @@
+name: Package v0.2.0-preview font downloads
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package-and-upload:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the published font version
+        uses: actions/checkout@v4
+        with:
+          ref: v0.2.0-preview
+          persist-credentials: false
+      - name: Create and validate two five-weight ZIP files
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+          for folder, name in [('Chive', 'Chive-v0.2.0-preview.zip'), ('ChiveBpmf', 'ChiveBpmf-v0.2.0-preview.zip')]:
+              source = Path('fonts') / folder
+              archive = Path(name)
+              fonts = sorted(source.glob('*.ttf'))
+              assert len(fonts) == 5
+              with ZipFile(archive, 'w', ZIP_DEFLATED, compresslevel=9) as z:
+                  for path in sorted(source.iterdir()):
+                      if path.is_file():
+                          z.write(path, arcname=f'{folder}/{path.name}')
+              with ZipFile(archive) as z:
+                  assert z.testzip() is None
+                  assert len([n for n in z.namelist() if n.endswith('.ttf')]) == 5
+                  for f in fonts:
+                      assert z.read(f'{folder}/{f.name}') == f.read_bytes()
+              print(f'{archive}: {archive.stat().st_size} bytes; five original TTFs verified')
+          PY
+      - name: Attach the ZIPs to the existing public preview release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v0.2.0-preview Chive-v0.2.0-preview.zip ChiveBpmf-v0.2.0-preview.zip --repo "$GITHUB_REPOSITORY"
