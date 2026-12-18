@@ -14,28 +14,29 @@ jobs:
         with:
           ref: v0.2.0-preview
           persist-credentials: false
-      - name: Create and validate two five-weight ZIP files
+      - name: Create and validate two recommended-weight ZIP files
         run: |
           python3 - <<'PY'
           from pathlib import Path
           from zipfile import ZipFile, ZIP_DEFLATED
-          for folder, name in [('Chive', 'Chive-v0.2.0-preview.zip'), ('ChiveBpmf', 'ChiveBpmf-v0.2.0-preview.zip')]:
+          for folder, name in [('Chive', 'Chive-Recommended-v0.2.0-preview.zip'), ('ChiveBpmf', 'ChiveBpmf-Recommended-v0.2.0-preview.zip')]:
               source = Path('fonts') / folder
               archive = Path(name)
-              fonts = sorted(source.glob('*.ttf'))
-              assert len(fonts) == 5
+              fonts = sorted(p for p in source.glob('*.ttf') if p.stem.endswith(('-Regular', '-Bold')))
+              assert len(fonts) == 2
+              assert {p.stem.rsplit('-', 1)[-1] for p in fonts} == {'Regular', 'Bold'}
               with ZipFile(archive, 'w', ZIP_DEFLATED, compresslevel=9) as z:
                   for path in sorted(source.iterdir()):
-                      if path.is_file():
+                      if path.is_file() and (path.suffix != '.ttf' or path in fonts):
                           z.write(path, arcname=f'{folder}/{path.name}')
               with ZipFile(archive) as z:
                   assert z.testzip() is None
-                  assert len([n for n in z.namelist() if n.endswith('.ttf')]) == 5
+                  assert len([n for n in z.namelist() if n.endswith('.ttf')]) == 2
                   for f in fonts:
                       assert z.read(f'{folder}/{f.name}') == f.read_bytes()
-              print(f'{archive}: {archive.stat().st_size} bytes; five original TTFs verified')
+              print(f'{archive}: {archive.stat().st_size} bytes; two recommended original TTFs verified')
           PY
       - name: Attach the ZIPs to the existing public preview release
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release upload v0.2.0-preview Chive-v0.2.0-preview.zip ChiveBpmf-v0.2.0-preview.zip --repo "$GITHUB_REPOSITORY"
+        run: gh release upload v0.2.0-preview Chive-Recommended-v0.2.0-preview.zip ChiveBpmf-Recommended-v0.2.0-preview.zip --repo "$GITHUB_REPOSITORY"
