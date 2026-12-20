@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Render the static preview with Pillow, NumPy and Noto Sans CJK in Linux."""
 from pathlib import Path
-from PIL import Image,ImageDraw,ImageFont
+from PIL import Image,ImageDraw,ImageFont,features
 import numpy as np
+assert features.check('raqm'), 'Pillow with libraqm is needed to render Unicode variation selectors'
 W,H=1400,1175
 im=Image.new('RGB',(W,H),'#f8f7f3');d=ImageDraw.Draw(im)
 label='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc';label_b='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
@@ -22,7 +23,9 @@ for i,(style,weight,zh) in enumerate(styles):
  d.line((800,y+15,800,y+159),fill='#e9e9e5',width=1)
  for folder,prefix,x in families:
   path=root/folder/(prefix+'-'+style+'.ttf');font=ImageFont.truetype(str(path),58)
-  for j,line in enumerate(['臺灣音樂課','學體觀藝鬱']):
+  # Explicitly select 樂 (ㄩㄝˋ) using the existing IVS in the Bopomofo font.
+  sample = '臺灣音樂\U000E01E1課' if folder == 'ChiveBpmf' else '臺灣音樂課'
+  for j,line in enumerate([sample,'學體觀藝鬱']):
    box=d.textbbox((x,y+16+j*72),line,font=font)
    assert box[2] < (800 if x==290 else 1350)-12,(folder,style,box)
    d.text((x,y+16+j*72),line,font=font,fill='#22241e')
